@@ -1,0 +1,31 @@
+{
+  "themeId": "zoo",
+  "themeName": "动物园",
+  "icon": "🦁",
+  "categories": {
+    "核心角色与设施": [
+      { "pinyin": "sì yǎng yuán", "hanzi": "饲养员" },
+      { "pinyin": "lǒng zi", "hanzi": "笼子" },
+      { "pinyin": "wéi lán", "hanzi": "围栏" },
+      { "pinyin": "zhǐ shì pái", "hanzi": "指示牌" },
+      { "pinyin": "rù kǒu", "hanzi": "入口" }
+    ],
+    "常见物品": [
+      { "pinyin": "hóu zi", "hanzi": "猴子" },
+      { "pinyin": "lǎo hǔ", "hanzi": "老虎" },
+      { "pinyin": "dà xiàng", "hanzi": "大象" },
+      { "pinyin": "cháng jǐng lù", "hanzi": "长颈鹿" },
+      { "pinyin": "xióng māo", "hanzi": "熊猫" },
+      { "pinyin": "shī zi", "hanzi": "狮子" },
+      { "pinyin": "kǒng què", "hanzi": "孔雀" },
+      { "pinyin": "qǐ é", "hanzi": "企鹅" }
+    ],
+    "环境与装饰": [
+      { "pinyin": "cǎo dì", "hanzi": "草地" },
+      { "pinyin": "shù", "hanzi": "树" },
+      { "pinyin": "shí", "hanzi": "石" },
+      { "pinyin": "shuǐ", "hanzi": "水" },
+      { "pinyin": "fáng zi", "hanzi": "房子" }
+    ]
+  }
+}

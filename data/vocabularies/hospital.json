@@ -1,0 +1,31 @@
+{
+  "themeId": "hospital",
+  "themeName": "医院",
+  "icon": "🏥",
+  "categories": {
+    "核心角色与设施": [
+      { "pinyin": "yī shēng", "hanzi": "医生" },
+      { "pinyin": "hù shi", "hanzi": "护士" },
+      { "pinyin": "bìng chuáng", "hanzi": "病床" },
+      { "pinyin": "jiù hù chē", "hanzi": "救护车" },
+      { "pinyin": "guà hào chù", "hanzi": "挂号处" }
+    ],
+    "常见物品": [
+      { "pinyin": "tīng zhēn qì", "hanzi": "听诊器" },
+      { "pinyin": "tǐ wēn jì", "hanzi": "体温计" },
+      { "pinyin": "yào piàn", "hanzi": "药片" },
+      { "pinyin": "zhēn tǒng", "hanzi": "针筒" },
+      { "pinyin": "bēng dài", "hanzi": "绷带" },
+      { "pinyin": "kǒu zhào", "hanzi": "口罩" },
+      { "pinyin": "guà hào dān", "hanzi": "挂号单" },
+      { "pinyin": "chǔ fāng dān", "hanzi": "处方单" }
+    ],
+    "环境与装饰": [
+      { "pinyin": "zhěn shì", "hanzi": "诊室" },
+      { "pinyin": "yào fáng", "hanzi": "药房" },
+      { "pinyin": "zǒu láng", "hanzi": "走廊" },
+      { "pinyin": "dēng", "hanzi": "灯" },
+      { "pinyin": "chuāng", "hanzi": "窗" }
+    ]
+  }
+}

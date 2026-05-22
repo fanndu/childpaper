@@ -1,0 +1,31 @@
+{
+  "themeId": "supermarket",
+  "themeName": "超市",
+  "icon": "🛒",
+  "categories": {
+    "核心角色与设施": [
+      { "pinyin": "shōu yín yuán", "hanzi": "收银员" },
+      { "pinyin": "huò jià", "hanzi": "货架" },
+      { "pinyin": "tuī chē", "hanzi": "推车" },
+      { "pinyin": "bǎo ān", "hanzi": "保安" },
+      { "pinyin": "rù kǒu", "hanzi": "入口" }
+    ],
+    "常见物品": [
+      { "pinyin": "píng guǒ", "hanzi": "苹果" },
+      { "pinyin": "niú nǎi", "hanzi": "牛奶" },
+      { "pinyin": "miàn bāo", "hanzi": "面包" },
+      { "pinyin": "shuǐ guǒ", "hanzi": "水果" },
+      { "pinyin": "shū cài", "hanzi": "蔬菜" },
+      { "pinyin": "bǐng gān", "hanzi": "饼干" },
+      { "pinyin": "guǒ zhī", "hanzi": "果汁" },
+      { "pinyin": "qiāo kè lì", "hanzi": "巧克力" }
+    ],
+    "环境与装饰": [
+      { "pinyin": "chū kǒu", "hanzi": "出口" },
+      { "pinyin": "dēng", "hanzi": "灯" },
+      { "pinyin": "qiáng", "hanzi": "墙" },
+      { "pinyin": "jià qiān", "hanzi": "价签" },
+      { "pinyin": "zhǐ shì pái", "hanzi": "指示牌" }
+    ]
+  }
+}

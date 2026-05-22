@@ -1,0 +1,31 @@
+{
+  "themeId": "park",
+  "themeName": "公园",
+  "icon": "🌳",
+  "categories": {
+    "核心角色与设施": [
+      { "pinyin": "yuán dīng", "hanzi": "园丁" },
+      { "pinyin": "cháng yǐ", "hanzi": "长椅" },
+      { "pinyin": "lā jī tǒng", "hanzi": "垃圾桶" },
+      { "pinyin": "lù dēng", "hanzi": "路灯" },
+      { "pinyin": "rù kǒu", "hanzi": "入口" }
+    ],
+    "常见物品": [
+      { "pinyin": "huā", "hanzi": "花" },
+      { "pinyin": "shù", "hanzi": "树" },
+      { "pinyin": "cǎo", "hanzi": "草" },
+      { "pinyin": "niǎo", "hanzi": "鸟" },
+      { "pinyin": "hú dié", "hanzi": "蝴蝶" },
+      { "pinyin": "fēng zheng", "hanzi": "风筝" },
+      { "pinyin": "huá tī", "hanzi": "滑梯" },
+      { "pinyin": "qiū qiān", "hanzi": "秋千" }
+    ],
+    "环境与装饰": [
+      { "pinyin": "xiǎo lù", "hanzi": "小路" },
+      { "pinyin": "hú", "hanzi": "湖" },
+      { "pinyin": "qiáo", "hanzi": "桥" },
+      { "pinyin": "shān", "hanzi": "山" },
+      { "pinyin": "shí zǐ lù", "hanzi": "石子路" }
+    ]
+  }
+}

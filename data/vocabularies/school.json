@@ -1,0 +1,31 @@
+{
+  "themeId": "school",
+  "themeName": "学校",
+  "icon": "🏫",
+  "categories": {
+    "核心角色与设施": [
+      { "pinyin": "lǎo shī", "hanzi": "老师" },
+      { "pinyin": "hēi bǎn", "hanzi": "黑板" },
+      { "pinyin": "kè zhuō", "hanzi": "课桌" },
+      { "pinyin": "jiǎng tái", "hanzi": "讲台" },
+      { "pinyin": "xiào mén", "hanzi": "校门" }
+    ],
+    "常见物品": [
+      { "pinyin": "shū běn", "hanzi": "书本" },
+      { "pinyin": "qiān bǐ", "hanzi": "铅笔" },
+      { "pinyin": "xiàng pí", "hanzi": "橡皮" },
+      { "pinyin": "chǐ zi", "hanzi": "尺子" },
+      { "pinyin": "shū bāo", "hanzi": "书包" },
+      { "pinyin": "fěn bǐ", "hanzi": "粉笔" },
+      { "pinyin": "dì qiú yí", "hanzi": "地球仪" },
+      { "pinyin": "jiǎng zhuàng", "hanzi": "奖状" }
+    ],
+    "环境与装饰": [
+      { "pinyin": "jiào shì", "hanzi": "教室" },
+      { "pinyin": "cāo chǎng", "hanzi": "操场" },
+      { "pinyin": "zǒu láng", "hanzi": "走廊" },
+      { "pinyin": "guó qí", "hanzi": "国旗" },
+      { "pinyin": "chuāng", "hanzi": "窗" }
+    ]
+  }
+}
